@@ -6,7 +6,7 @@
   - HTML5 como nuevo estándar que une varias tecnologías
 * Componentes básicos de documentos HTML5
 * Estructura de documento HTML 
-  - Etiquétas básicas de estructura
+  - Etiquetas básicas de estructura
   - Estructura de cabecera
   - Estructura de cuerpo
 
@@ -27,12 +27,13 @@
   * Selectores
   * Eventos
   * APIs
-  * Librerias externas
+  * Librerías externas
 * Audio y Vídeo
   * Vídeo en HTML5
-    * Programación de reprductor
+    * Programación de reproductor
     * Formatos
     * Atributos
   * Audio en HTML5
-    * Programando reprductor
+    * Programando reproductor
     * Atributos
+
